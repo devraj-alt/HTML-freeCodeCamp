@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="author" content="Devraj Roy">
+    <meta name="description" content="This page contains all the things I need to learn about HTML"> 
+    <title>HTML Tables</title>
+    <link rel="icon" href="les7icon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="les7.css" type="text/css">
+</head>
+<body>
+    <h1>HTML Tables</h1>
+    <hr>
+    <table>
+        <caption>My Daily Schedule</caption>
+        <thead>
+        <tr>
+            <th scope="col">&nbsp;</th>
+        <th scope="col">Time</th>
+        <th scope="col">Subjects</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <th scope="row">Morning</th>
+            <td>
+                <time datetime="08:00" lang="en">8am</time> - <time datetime="11:00" lang="en">11am</time>
+            </td>
+            <td>
+                HTML
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">Morning</th>
+            <td>
+                <time datetime="11:00" lang="en">11am</time> - <time datetime="12:00" lang="en">12pm</time>
+            </td>
+            <td>
+                CSS
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">Break</th>
+            <td colspan="2">
+                <time datetime="12:00" lang="en">12pm</time> - <time datetime="13:00" lang="en">1pm</time> <span>Free Time</span>
+            </td>
+        </tr>
+        <tr>
+            <th scope="row">Afternoon</th>
+            <td>
+                <time datetime="13:00" lang="en">1pm</time> - <time datetime="15:00" lang="en">3pm</time>
+            </td>
+            <td>
+                JavaScript
+            </td>
+        </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th scope="row">Relax</th>
+                <td colspan="2">Eat, Sleep, Code</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
